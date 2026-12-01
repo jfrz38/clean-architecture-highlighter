@@ -48,7 +48,7 @@
   "devDependencies": {
     "@jfrz38/clean-architecture-highlighter-core": "workspace:*",
     "@types/node": "25.x",
-    "eslint": "10.13.0",
-    "typescript-eslint": "8.72.0"
+    "eslint": "10.15.0",
+    "typescript-eslint": "8.74.0"
   }
 }
